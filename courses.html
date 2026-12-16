@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебные курсы и расписание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Образовательный центр</h1>
+            <p>Актуальные направления обучения и расписание ближайших потоков</p>
+        </div>
+        <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">Образовательный центр</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Главная</a></li>
+                <li><a href="#courses" class="nav-link">Курсы</a></li>
+                <li><a href="#schedule" class="nav-link">Расписание</a></li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+    </header>
+
+    <main class="container">
+        
+        <!-- Секция с описанием курсов -->
+        <section class="courses-section">
+            <h2 class="section-title">Наши курсы</h2>
+            <div class="courses-grid">
+                
+                <!-- Карточка курса 1 -->
+                <article class="course-card">
+                    <span class="badge">Для начинающих</span>
+                    <h3>Веб-разработка с нуля</h3>
+                    <p class="course-desc">Изучите HTML, CSS и основы JavaScript. Создадите свой первый адаптивный сайт и научитесь работать с системой контроля версий Git.</p>
+                    <ul class="course-details">
+                        <li><strong>Длительность:</strong> 2 месяца</li>
+                        <li><strong>Формат:</strong> Онлайн / Офлайн</li>
+                    </ul>
+                    <a href="#schedule" class="btn">Смотреть расписание</a>
+                </article>
+
+                <!-- Карточка курса 2 -->
+                <article class="course-card">
+                    <span class="badge badge-pro">Продвинутый</span>
+                    <h3>Python для анализа данных</h3>
+                    <p class="course-desc">Освойте библиотеки Pandas, NumPy и Matplotlib. Научитесь обрабатывать большие массивы данных и строить наглядные графики.</p>
+                    <ul class="course-details">
+                        <li><strong>Длительность:</strong> 3 месяца</li>
+                        <li><strong>Формат:</strong> Онлайн-вебинары</li>
+                    </ul>
+                    <a href="#schedule" class="btn">Смотреть расписание</a>
+                </article>
+
+                <!-- Карточка курса 3 -->
+                <article class="course-card">
+                    <span class="badge">Дизайн</span>
+                    <h3>UX/UI дизайн интерфейсов</h3>
+                    <p class="course-desc">Научитесь проектировать удобные сайты и мобильные приложения в Figma, проводить исследования пользователей и собирать прототипы.</p>
+                    <ul class="course-details">
+                        <li><strong>Длительность:</strong> 2.5 месяца</li>
+                        <li><strong>Формат:</strong> Офлайн в аудитории</li>
+                    </ul>
+                    <a href="#schedule" class="btn">Смотреть расписание</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Секция с расписанием -->
+        <section id="schedule" class="schedule-section">
+            <h2 class="section-title">Расписание занятий</h2>
+            <div class="table-responsive">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Название курса</th>
+                            <th>Дни недели</th>
+                            <th>Время (местное)</th>
+                            <th>Преподаватель</th>
+                            <th>Старт группы</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Веб-разработка с нуля</strong></td>
+                            <td>Пн, Ср, Пт</td>
+                            <td>19:00 – 21:00</td>
+                            <td>Алексей Смирнов</td>
+                            <td>15 января</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Python для анализа данных</strong></td>
+                            <td>Вт, Чт</td>
+                            <td>18:30 – 20:30</td>
+                            <td>Елена Волкова</td>
+                            <td>20 января</td>
+                        </tr>
+                        <tr>
+                            <td><strong>UX/UI дизайн интерфейсов</strong></td>
+                            <td>Сб</td>
+                            <td>11:00 – 15:00</td>
+                            <td>Мария Козлова</td>
+                            <td>1 февраля</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+<footer class="footer">
+        <div class="container footer-grid">
+            
+            <!-- Колонка 1: О центре -->
+            <div class="footer-col">
+                <h3>Образовательный центр</h3>
+                <p>Помогаем освоить востребованные профессии с нуля под руководством практикующих экспертов.</p>
+            </div>
+
+            <!-- Колонка 2: Навигация -->
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                 <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="#courses">Наши курсы</a></li>
+                    <li><a href="#schedule">Расписание занятий</a></li>
+                </ul>
+            </div>
+
+            <!-- Колонка 3: Контакты -->
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-contacts">
+                    <li>г. Пермь, ул. Ленина, д. 50, офис 302</li>
+                    <li><a href="tel:+73422000000">+7 (342) 200-00-00</a></li>
+                    <li><a href="mailto:info@edu-center.ru">info@edu-center.ru</a></li>
+                    <li>Пн–Пт: 09:00 – 20:00</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Образовательный центр. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</html>
